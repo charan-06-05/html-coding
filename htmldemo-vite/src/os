@@ -1,0 +1,14 @@
+# include <stdio.h> 
+# include "rand.h" 
+int main() 
+{ 
+int i,n; 
+ 
+FILE *fp; 
+fp=fopen("file.txt","w"); 
+for(i=1;i<=10;i++) 
+{ 
+    n=myrand(); 
+    fprintf(fp,"%d\n",n); 
+} 
+} 
